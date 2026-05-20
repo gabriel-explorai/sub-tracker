@@ -1,0 +1,16 @@
+[project]
+name = "sub-tracker"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "google-api-python-client>=2.120",
+    "google-auth>=2.29",
+    "google-auth-oauthlib>=1.2",
+    "python-dotenv>=1.2.2",
+    "requests>=2.31",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.13",
+]

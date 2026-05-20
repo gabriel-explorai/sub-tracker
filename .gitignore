@@ -1,0 +1,9 @@
+# Secrets and OAuth state — never commit these
+.env
+token*.json
+credentials.json
+
+# Python
+__pycache__/
+.mypy_cache/
+.venv/
